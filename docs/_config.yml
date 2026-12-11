@@ -1,0 +1,10 @@
+title: Eclipse 2026
+description: Total solar eclipse of 12 August 2026 — corona, prominences and diamond ring, from RAW to 32-bit HDR in Python
+markdown: kramdown
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+  - jekyll-default-layout
+titles_from_headings:
+  strip_title: false

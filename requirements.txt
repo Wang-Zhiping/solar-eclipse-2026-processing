@@ -1,0 +1,9 @@
+numpy
+scipy
+rawpy
+opencv-python-headless
+tifffile
+exifread
+matplotlib
+pillow
+imageio-ffmpeg  # optional: H.264 video in figures/make_moon_motion.py

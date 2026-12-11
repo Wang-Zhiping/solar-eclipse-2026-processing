@@ -1,0 +1,49 @@
+{%- assign zh = false -%}{%- if page.url contains '/zh/' -%}{%- assign zh = true -%}{%- endif -%}
+{%- if zh -%}{%- assign other = page.url | remove_first: '/zh' -%}{%- assign base = '/zh/' -%}{%- else -%}{%- assign other = '/zh' | append: page.url -%}{%- assign base = '/' -%}{%- endif -%}
+{%- assign home = false -%}{%- if page.url == '/' or page.url == '/zh/' -%}{%- assign home = true -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="{% if zh %}zh-CN{% else %}en{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}Eclipse 2026</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@600;700&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=4">
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };</script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<nav class="top-nav" aria-label="Main navigation">
+  <div class="top-nav-inner">
+    <a class="brand" href="{{ base | relative_url }}">Eclipse 2026</a>
+    {%- if zh -%}
+    {%- assign labels = "流程|合成|生光|数字" | split: "|" -%}
+    {%- else -%}
+    {%- assign labels = "Pipeline|Composite|Third contact|Numbers" | split: "|" -%}
+    {%- endif -%}
+    {%- assign pages = "pipeline|composite|contact|summary" | split: "|" -%}
+    {%- for p in pages -%}
+    {%- assign u = base | append: p | append: '.html' -%}
+    <a class="nav-link{% if page.url == u %} active{% endif %}" href="{{ u | relative_url }}">{{ labels[forloop.index0] }}</a>
+    {%- endfor -%}
+    <span class="lang-switch">
+      <a {% unless zh %}class="on" aria-current="true"{% endunless %} href="{% if zh %}{{ other | relative_url }}{% else %}{{ page.url | relative_url }}{% endif %}">EN</a>
+      <a {% if zh %}class="on" aria-current="true"{% endif %} href="{% if zh %}{{ page.url | relative_url }}{% else %}{{ other | relative_url }}{% endif %}">中文</a>
+    </span>
+  </div>
+</nav>
+<main class="post{% if home %} is-home{% endif %}" id="main">
+{%- unless home %}
+<div class="eyebrow"><a href="{{ base | relative_url }}">Eclipse 2026</a></div>
+{%- endunless %}
+{{ content }}
+</main>
+<footer class="foot">
+  {% if zh %}照片：<a href="https://wang-zhiping.github.io/">Zhiping Wang</a> · 代码：<a href="https://github.com/Wang-Zhiping/solar-eclipse-2026-processing">GitHub</a>{% else %}Photographs: <a href="https://wang-zhiping.github.io/">Zhiping Wang</a> · Code: <a href="https://github.com/Wang-Zhiping/solar-eclipse-2026-processing">GitHub</a>{% endif %}
+</footer>
+</body>
+</html>

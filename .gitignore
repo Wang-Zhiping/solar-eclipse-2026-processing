@@ -1,0 +1,26 @@
+# data and results (large, not part of the repository)
+01_RAW_original/
+02_analysis/
+03_*/
+04_*/
+05_aligned/
+06_HDR_output/
+07_HDR_result/
+*.zip
+figures_out/
+*.ARW
+*.arw
+*.dng
+*.tif
+*.tiff
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
