@@ -34,6 +34,10 @@ Totality lasted about 92–111 s (bounded by the frame gaps on both sides).
 
 ## What went into each picture
 
+![The seven HDR images](images/08_all_hdr_images.jpg)
+
+*Top: totality (HDR01 all 42 frames, HDR02, HDR03, HDR08 single brackets). Bottom: third contact.*
+
 | Picture | Frames | Span | Exposures |
 |---|---|---|---|
 | HDR01 | 42 | 63 s | 1/1000 – 4 s |
