@@ -130,7 +130,7 @@ The moon-limb fits (only those with rms ≤ 3 px and R within 3 px of the median
 $$ \mathbf{m}_i - \mathbf{S}_i = \mathbf{M}_0 + \mathbf{b}_{\text{exposure}} + \mathbf{v}\,(t_i - t_\text{ref}) $$
 
 with one bias $$\mathbf{b}$$ per exposure (zero for 1/15 s). Result:
-**v = (0.051, −0.163) ± 0.005 px/s, |v| = 0.170 px/s = 0.36″/s**, model rms 0.30 px. Over the 63 s of HDR01 the moon
+**v = (0.051, −0.163) ± 0.005 px/s, \|v\| = 0.170 px/s = 0.36″/s**, model rms 0.30 px. Over the 63 s of HDR01 the moon
 moves about 11 px. The merge uses the model position $$\mathbf{M}_0 + \mathbf{v}(t - t_\text{ref})$$ of every frame.
 
 ![The moon at the start and the end of totality](images/05_moon_start_vs_end.jpg)

@@ -102,7 +102,7 @@ $$ w(\theta)^2 = w_0^2 + \big(L\cos(\theta-\varphi)\big)^2 $$
 
 $$ \mathbf{m}_i - \mathbf{S}_i = \mathbf{M}_0 + \mathbf{b}_{\text{档位}} + \mathbf{v}\,(t_i - t_\text{ref}) $$
 
-每个档位一个偏差 $$\mathbf{b}$$（1/15 s 为 0）。结果：**v = (0.051, −0.163) ± 0.005 px/s，|v| = 0.170 px/s = 0.36″/s**，模型 rms 0.30 px。HDR01 的 63 s 里月亮移动约 11 px。合成时每帧的月亮位置用模型值 $$\mathbf{M}_0 + \mathbf{v}(t - t_\text{ref})$$。
+每个档位一个偏差 $$\mathbf{b}$$（1/15 s 为 0）。结果：**v = (0.051, −0.163) ± 0.005 px/s，\|v\| = 0.170 px/s = 0.36″/s**，模型 rms 0.30 px。HDR01 的 63 s 里月亮移动约 11 px。合成时每帧的月亮位置用模型值 $$\mathbf{M}_0 + \mathbf{v}(t - t_\text{ref})$$。
 
 ![全食开始和结束时的月亮](../images/05_moon_start_vs_end.jpg)
 
